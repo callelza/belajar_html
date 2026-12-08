@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Form</title>
+</head>
+<body>
+    <form action="proses.php" method="post">
+        <label for="nama">Nama:</label>
+        <input type="text" id="nama" name="nama" required><br><br>
+        <label for="nim">Nim:</label>
+        <input type="number" id="nim" name="nim" required><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+        alamat:
+        <textarea name="alamat" rows="4" cols="50" required></textarea><br><br>
+        <label for="gender">Jenis Kelamin:</label><br>  
+        <input type="radio" name="gender" value="Laki-laki" required>Laki-laki
+        <input type="radio" name="gender" value="Perempuan" required>Perempuan<br><br>
+        <label for="hobi">Hobi:</label><br>
+        <input type="checkbox" name="hobi" value="Membaca">Membaca
+        <input type="checkbox" name="hobi" value="Menulis">Menulis
+        <input type="checkbox" name="hobi" value="Olahraga">Olahraga
+        <input type="checkbox" name="hobi" value="Ngoding">Ngoding<br><br>
+        Pekerjaan:
+        <select name="pekerjaan" required>
+            <option value="">Pilih Pekerjaan</option>
+            <option value="Pelajar">Pelajar</option>
+            <option value="Mahasiswa">Mahasiswa</option>
+            <option value="Karyawan">Karyawan</option>
+            <option value="Wiraswasta">Wiraswasta</option>
+        </select><br><br>
+
+        Upload Foto KTP:
+        <input type="file" name="foto" accept=".jpeg,.jpg,image/*"><br><br>
+        
+        <label for="pesan">Pesan:</label><br>
+        <textarea id="pesan" name="pesan" rows="4" cols="50" required></textarea><br><br>
+        <button type="button">Button</button>
+        <button type="reset">Reset</button>
+        <input type="submit" value="Kirim">
+    </form>
+    
+</body>
+</html>
